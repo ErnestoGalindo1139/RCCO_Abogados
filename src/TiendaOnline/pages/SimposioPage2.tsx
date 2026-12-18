@@ -89,7 +89,7 @@ export const SIMPOSIO: {
         'Continuamos construyendo este encuentro de la mano de RCCO Abogados.',
     },
   ],
-  // Si está vacío se conserva CarruselExpositores, con los datos de tu proyecto.
+  // Si está vacío se muestran las fichas de la segunda edición en el carrusel.
   // Añade los ponentes confirmados aquí para usar las cuatro cards del diseño Stitch.
   ponentes: [],
   programaConfirmado: false,
@@ -693,7 +693,7 @@ export const SimposioPage2 = (): React.JSX.Element => {
             </div>
           ) : (
             <div className="sp-existing-speakers">
-              <CarruselExpositores porConfirmar />
+              <CarruselExpositores segundaEdicion />
             </div>
           )}
           {/* <div className="sp-section-bottom">

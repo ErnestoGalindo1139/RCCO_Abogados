@@ -104,6 +104,64 @@
 .rg-export:hover {
   background: #f1d190;
 }
+/*
+.rg-invitation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.rg-invitation {
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: 1.5rem;
+  border: 1px solid #d7dfe9;
+  border-radius: 1rem;
+  color: #172b45;
+  background: #fff;
+}
+.rg-invitation::backdrop {
+  background: rgb(11 24 44 / 65%);
+}
+.rg-invitation header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.rg-invitation section {
+  margin-block-start: 1rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid #d7dfe9;
+}
+.rg-invitation input {
+  display: block;
+  width: 100%;
+  margin-block: 0.35rem 0.75rem;
+  padding: 0.5rem;
+  border: 1px solid #8b98a7;
+  border-radius: 0.4rem;
+}
+.rg-invitation button {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #8b98a7;
+  border-radius: 0.4rem;
+  background: #edf3fa;
+}
+.rg-invitation button:disabled {
+  opacity: 0.5;
+}
+.rg-hero .rg-invitation p {
+  margin: 0.5rem 0 0;
+  color: #334965;
+}
+.rg-hero .rg-invitation [role='status'] {
+  color: #17623a;
+}
+.rg-hero .rg-invitation [role='alert'] {
+  color: #a21c27;
+}
+*/
 .rg-content {
   max-width: 1800px;
   margin: -38px auto 0;

@@ -291,6 +291,17 @@
 }
 .rcco-simposio .sp-existing-speakers button:hover { background: #e4ecfc; }
 .rcco-simposio .sp-existing-speakers button svg { color: var(--sp-navy); }
+.rcco-simposio .sp-existing-speakers .sp-speaker-selector {
+  background: transparent;
+  border-color: transparent;
+  color: var(--sp-ink);
+}
+.rcco-simposio .sp-existing-speakers .sp-speaker-selector svg { color: currentColor; }
+.rcco-simposio .sp-existing-speakers .sp-speaker-selector:hover { background: #ffffff1a; }
+.rcco-simposio .sp-existing-speakers .sp-speaker-selector[aria-pressed="true"] {
+  background: var(--sp-cream);
+  color: var(--sp-navy);
+}
 .rcco-simposio .sp-existing-speakers .shadow-xl {
   background: var(--sp-cream);
   border: 1px solid var(--sp-line);
